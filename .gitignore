@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+Pipfile.lock
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+/dist
+/build
+
+# VSCode
+.vscode/
+
+# Temp files
+*.log
+*.tmp
+*.swp
+
+# Media or downloaded files
+*.mp3
+*.webm
+*.mp4
+
+# PyTorch
+*.pth
+
+# Other
+.idea/
+

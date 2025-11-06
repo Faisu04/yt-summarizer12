@@ -1,0 +1,11 @@
+flask
+flask-cors
+pytube
+openai-whisper
+transformers
+torch
+sentencepiece
+werkzeug
+gunicorn
+moviepy
+yt-dlp
